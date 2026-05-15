@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "9/xCJKlCI3KcPnPTjYEGQd+mDREa7ORFLtnO9Xq7KcvqwtF1u3994h3D6rgvmIXZGgS7oA04rTJjb3sBu9+hPQ==",
+  "success": true,
+  "projectFilePath": "D:\\TEST Project\\Test\\.NET\\MVCLearning\\MVCTutorial.Business\\MVCTutorial.Business.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Shivam Singh\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\Shivam Singh\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
